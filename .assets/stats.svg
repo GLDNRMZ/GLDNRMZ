@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" fill="none">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace; }
+</style>
+<rect x="0.5" y="0.5" width="999" height="119" rx="14" fill="#171511" stroke="#2b271e"/>
+<text x="125" y="64" text-anchor="middle" class="sans" font-size="40" font-weight="700" fill="#f2c14e">14</text>
+<text x="125" y="92" text-anchor="middle" class="mono" font-size="13" fill="#9a9384" letter-spacing="1.2">OPEN-SOURCE RESOURCES</text>
+<text x="375" y="64" text-anchor="middle" class="sans" font-size="40" font-weight="700" fill="#f2c14e">QBox</text>
+<text x="375" y="92" text-anchor="middle" class="mono" font-size="13" fill="#9a9384" letter-spacing="1.2">PRIMARY FRAMEWORK</text>
+<line x1="250" y1="26" x2="250" y2="94" stroke="#2b271e"/>
+<text x="625" y="64" text-anchor="middle" class="sans" font-size="40" font-weight="700" fill="#f2c14e">ox_lib</text>
+<text x="625" y="92" text-anchor="middle" class="mono" font-size="13" fill="#9a9384" letter-spacing="1.2">UI AND CALLBACKS</text>
+<line x1="500" y1="26" x2="500" y2="94" stroke="#2b271e"/>
+<text x="875" y="64" text-anchor="middle" class="sans" font-size="40" font-weight="700" fill="#f2c14e">2023</text>
+<text x="875" y="92" text-anchor="middle" class="mono" font-size="13" fill="#9a9384" letter-spacing="1.2">BUILDING SINCE</text>
+<line x1="750" y1="26" x2="750" y2="94" stroke="#2b271e"/>
+</svg>

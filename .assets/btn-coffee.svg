@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="52" viewBox="0 0 246 52" fill="none">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace; }
+</style>
+<rect x="0.5" y="0.5" width="245" height="51" rx="10" fill="#171511" stroke="#2b271e"/>
+<g transform="translate(20 14)"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M8 3v2M12 3v2" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="31.5" class="mono" font-size="15" fill="#ece8df">Buy me a coffee</text>
+<path d="M216 32 L225 23 M219 23 H225 V29" stroke="#9a9384" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

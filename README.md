@@ -1,62 +1,35 @@
-# <a href="https://discordapp.com/users/500441130303881247" style="color: #FFD700;">GLDNRMZ</a> 
-<p align="left">
-  <a href="https://komarev.com/ghpvc/?username=GLDNRMZ">
-    <img src="https://komarev.com/ghpvc/?username=GLDNRMZ&label=Profile%20Views&color=00FFFF&style=flat-square" alt="GLDNRMZ's profile views" />
-  </a>
+<img src=".assets/banner.svg" width="100%" alt="GLDNRMZ, FiveM developer: jobs, systems and gameplay scripts for QBCore and QBox servers.">
+
+I write FiveM resources: jobs, gameplay systems and small quality-of-life scripts for QBCore and QBox servers. I keep them configurable, validate anything that matters on the server, and lean on ox_lib and ox_inventory instead of reinventing them.
+
+<img src=".assets/stats.svg" width="100%" alt="14 open-source resources, QBox as primary framework, ox_lib for UI and callbacks, building since 2023">
+
+### Featured
+
+<a href="https://github.com/GLDNRMZ/gldnrmz-aidoc"><img src=".assets/card-aidoc.svg" width="100%" alt="gldnrmz-aidoc: an NPC ambulance crew drives to downed players and performs CPR when no EMS are on duty"></a>
+
+### Open source
+
+<p>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-dumpsters"><img src=".assets/card-dumpsters.svg" width="49%" alt="gldnrmz-dumpsters: search dumpsters for tiered loot"></a>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-housekeeper"><img src=".assets/card-housekeeper.svg" width="49%" alt="gldnrmz-housekeeper: house cleaning job with 16 routes"></a>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-hostage"><img src=".assets/card-hostage.svg" width="49%" alt="gldnrmz-hostage: take players or NPCs hostage at gunpoint"></a>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-elevators"><img src=".assets/card-elevators.svg" width="49%" alt="gldnrmz-elevators: multi-floor elevators with access locks"></a>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-buyers"><img src=".assets/card-buyers.svg" width="49%" alt="gldnrmz-buyers: configurable buyers and shops"></a>
+  <a href="https://github.com/GLDNRMZ/gldnrmz-clawmachine"><img src=".assets/card-clawmachine.svg" width="49%" alt="gldnrmz-clawmachine: server-validated claw machines"></a>
 </p>
 
----
+More in [my repositories](https://github.com/GLDNRMZ?tab=repositories&q=gldnrmz-).
 
-## 📊 GitHub Stats
-<p align="left">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" height="180" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages" height="180" />
-</p>
+### Tools I use most
 
----
+<img src="https://skillicons.dev/icons?i=lua,js,html,css,mysql,git,vscode,discord&theme=dark" alt="Lua, JavaScript, HTML, CSS, MySQL, Git, VS Code, Discord">
 
-## 🌐 Links
-<p align="center">
-  <a href="https://discord.gg/7YHJ7774jA">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Badge" />
-  </a>
-  <a href="https://5metrics.dev/resources?search=gldnrmz">
-    <img src="https://img.shields.io/badge/5Metrics-00BFFF?style=for-the-badge&logoColor=white" alt="5Metrics Badge" />
-  </a>
-  <a href="https://forum.cfx.re/u/gldnrmz/summary">
-    <img src="https://img.shields.io/badge/CFX-32CD32?style=for-the-badge&logoColor=white" alt="CFX Badge" />
-  </a>
-  <a href="#" style="color:#FFD700; text-decoration: none; font-weight: bold;">
-    <img src="https://img.shields.io/badge/Tebex-FFD700?style=for-the-badge&logoColor=white" alt="Tebex Badge" />
-  </a>
-</p>
+### Find me
 
----
-
-## 🎯 Focus Areas
-- 🔧 Custom FiveM systems & gameplay mechanics  
-- 🧩 QBCore / QBox framework development  
-- 🔌 ox_lib and ox_inventory integrations  
-- ⚙️ Configurable, maintainable architecture  
-- 🚀 Server-side performance optimization  
-
----
-
-## 🛠 Technologies
-- 💻 Lua  
-- 🌐 JavaScript  
-- 🗄 SQL  
-- 🎮 FiveM  
-- 🔲 QBCore / QBox  
-- 🧰 ox_lib  
-- 📦 ox_inventory  
-- 🛠 MySQL / MariaDB  
-- 🧑‍💻 Git
-
----
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/gldnrmz" target="_blank">
-    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px; width: 174px; box-shadow: 0px 3px 2px rgba(190, 190, 190, 0.5);" />
-  </a>
+<p>
+  <a href="https://discord.gg/7YHJ7774jA"><img src=".assets/btn-discord.svg" height="44" alt="Discord"></a>
+  <a href="https://5metrics.dev/resources?search=gldnrmz"><img src=".assets/btn-5metrics.svg" height="44" alt="5Metrics"></a>
+  <a href="https://forum.cfx.re/u/gldnrmz/summary"><img src=".assets/btn-cfx.svg" height="44" alt="Cfx.re forum"></a>
+  <a href="https://www.buymeacoffee.com/gldnrmz"><img src=".assets/btn-coffee.svg" height="44" alt="Buy me a coffee"></a>
 </p>

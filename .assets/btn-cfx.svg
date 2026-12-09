@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="52" viewBox="0 0 218 52" fill="none">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace; }
+</style>
+<rect x="0.5" y="0.5" width="217" height="51" rx="10" fill="#171511" stroke="#2b271e"/>
+<g transform="translate(20 14)"><path d="M4 5h16v10H9l-5 4z" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="31.5" class="mono" font-size="15" fill="#ece8df">Cfx.re forum</text>
+<path d="M188 32 L197 23 M191 23 H197 V29" stroke="#9a9384" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

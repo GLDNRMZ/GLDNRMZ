@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" fill="none">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace; }
+</style>
+<rect x="0.5" y="0.5" width="999" height="169" rx="14" fill="#171511" stroke="#2b271e"/>
+<text x="28" y="40" class="mono" font-size="12" fill="#f2c14e" letter-spacing="1.5">LUA · QBCORE · QBOX · ESX</text>
+<text x="28" y="80" class="sans" font-size="28" font-weight="700" fill="#ece8df">gldnrmz-aidoc</text>
+<text x="28" y="110" class="sans" font-size="16" fill="#9a9384">An NPC ambulance crew drives to downed players and performs CPR when</text>
+<text x="28" y="133" class="sans" font-size="16" fill="#9a9384">no EMS are on duty. Server-checked, with hospital transport as a fallback.</text>
+<path d="M958 44 L972 30 M962 30 H972 V40" stroke="#f2c14e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="150" width="28" height="3" rx="1.5" fill="#f2c14e"/>
+</svg>
