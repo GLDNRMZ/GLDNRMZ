@@ -29,6 +29,7 @@ More in [my repositories](https://github.com/GLDNRMZ?tab=repositories&q=gldnrmz-
 
 <p>
   <a href="https://discord.gg/7YHJ7774jA"><img src=".assets/btn-discord.svg" height="44" alt="Discord"></a>
+  <a href="https://gldnrmz.github.io/website/"><img src=".assets/btn-website.svg" height="44" alt="Website"></a>
   <a href="https://5metrics.dev/resources?search=gldnrmz"><img src=".assets/btn-5metrics.svg" height="44" alt="5Metrics"></a>
   <a href="https://forum.cfx.re/u/gldnrmz/summary"><img src=".assets/btn-cfx.svg" height="44" alt="Cfx.re forum"></a>
   <a href="https://www.buymeacoffee.com/gldnrmz"><img src=".assets/btn-coffee.svg" height="44" alt="Buy me a coffee"></a>

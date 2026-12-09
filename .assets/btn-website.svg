@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="52" viewBox="0 0 172 52" fill="none">
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace; }
+</style>
+<rect x="0.5" y="0.5" width="171" height="51" rx="10" fill="#171511" stroke="#2b271e"/>
+<g transform="translate(20 14)"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3c-2.5 2.5-3.8 5.5-3.8 9s1.3 6.5 3.8 9" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="31.5" class="mono" font-size="15" fill="#ece8df">Website</text>
+<path d="M142 32 L151 23 M145 23 H151 V29" stroke="#9a9384" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
