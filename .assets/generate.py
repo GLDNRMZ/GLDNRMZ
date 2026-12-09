@@ -175,6 +175,13 @@ def stats():
         if i:
             parts.append(f'<line x1="{col * i:g}" y1="26" x2="{col * i:g}" y2="94" stroke="{LINE}"/>')
     write("stats.svg", svg(W, H, "\n".join(parts)))
+    # keep the README's alt text in step with the panel
+    readme = OUT.parent / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    new = re.sub(r'alt="\d+ open-source resources', f'alt="{COUNT} open-source resources', text)
+    if new != text:
+        readme.write_text(new, encoding="utf-8")
+        print("updated README count")
 
 
 # ---------------------------------------------------------------- cards
