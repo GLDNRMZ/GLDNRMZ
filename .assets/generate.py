@@ -2,7 +2,10 @@
 
 Edit the data below, then run:  python .assets/generate.py
 """
+import json
 import random
+import re
+import urllib.request
 from pathlib import Path
 
 OUT = Path(__file__).parent
@@ -126,8 +129,35 @@ def banner():
 
 
 # ---------------------------------------------------------------- stats
+USER = "GLDNRMZ"
+PREFIX = "gldnrmz-"
+FALLBACK_COUNT = 13  # used if GitHub can't be reached
+
+
+def resource_count():
+    """Count public, non-fork repos whose name starts with PREFIX."""
+    names, page = [], 1
+    try:
+        while True:
+            url = f"https://api.github.com/users/{USER}/repos?type=owner&per_page=100&page={page}"
+            req = urllib.request.Request(url, headers={"User-Agent": "profile-readme-generator"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                batch = json.load(r)
+            if not batch:
+                break
+            names += [b["name"] for b in batch if not b["fork"] and b["name"].lower().startswith(PREFIX)]
+            page += 1
+    except Exception as e:
+        print(f"could not reach GitHub ({e}); using {FALLBACK_COUNT}")
+        return FALLBACK_COUNT
+    print(f"{len(names)} public {PREFIX} repos")
+    return len(names)
+
+
+COUNT = resource_count()
+
 STATS = [
-    ("14", "OPEN-SOURCE RESOURCES"),
+    (str(COUNT), "OPEN-SOURCE RESOURCES"),
     ("QBox", "PRIMARY FRAMEWORK"),
     ("ox_lib", "UI AND CALLBACKS"),
     ("2023", "BUILDING SINCE"),

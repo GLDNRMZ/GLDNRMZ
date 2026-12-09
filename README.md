@@ -2,7 +2,7 @@
 
 I write FiveM resources: jobs, gameplay systems and small quality-of-life scripts for QBCore and QBox servers. I keep them configurable, validate anything that matters on the server, and lean on ox_lib and ox_inventory instead of reinventing them.
 
-<img src=".assets/stats.svg" width="100%" alt="14 open-source resources, QBox as primary framework, ox_lib for UI and callbacks, building since 2023">
+<img src=".assets/stats.svg" width="100%" alt="13 open-source resources, QBox as primary framework, ox_lib for UI and callbacks, building since 2023">
 
 ### Featured
 
